@@ -1,1 +1,37 @@
 Test
+1. 1. * sfsfd* sdsdf
+1. 1. sfd
+1. 1. sdf
+1. 1. sdf
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+| Pin | Code | Clio III Ph2 | Megane III | Kangoo II | Trafic II | Twingo II | Koleos I | Description                                          |
+|-----|------|--------------|------------|-----------|-----------|-----------|----------|------------------------------------------------------|
+| 1   | 34HY | *            | *          | *         | *         | *         | *        | Multimedia Stop/Start Control                        |
+| 2   | BPT3 | *            | *          | *         | *         | *         | *        | + Battery Protected / Timed Relay                    |
+| 3   | BCP4 | *            | *          | *         | *         | *         | *        | Protected + Battery Feed Circuit Breaker Memory Fuse |
+| 4   | 34AP | *            | *          | *         | *         | *         | *        | Radio Satellite Signal L0                            |
+| 5   | 34AQ | *            | *          | *         | *         | *         | *        | Radio Satellite Signal L1                            |
+| 6   | 34AR | *            | *          | *         | *         | *         | *        | Radio Satellite Signal L2                            |
+| 7   | 34AO | *            | *          | *         |           |           | *        | Radio Satellite L3 (Line 3) Signal                   |
+| 8   | 34AU | *            | *          | *         | *         | *         | *        | Radio Satellite IN2 Signal                           |
+| 9   | 34AT | *            | *          | *         | *         | *         | *        | Radio Satellite IN1 Signal                           |
+| 10  | 34AS | *            | *          | *         | *         | *         | *        | Radio Satellite IN0 Signal                           |
+| 11  | 34HU | *            | *          | *         | *         | *         | *        | Multimedia Wake-Up Signal                            |
+| 12  | NAM  | *            | *          | *         | *         | *         | *        | Upper Left-Hand Cross Member Electronic Earth        |
+| 13  |      |              |            |           |           |           |          |                                                      |
+| 14  | 96C  |              |            | *         |           |           |          | + Driver's Seat Belt Reminder Light                  |
+| 15  | 107X | *            | *          | *         | *         | *         | *        | Diagnostic Socket Can L Multimedia Signal            |
+| 16  | 107W | *            | *          | *         | *         | *         | *        | Diagnostic Socket Can H Multimedia Signal            |
+| 17  | 133C | *            | *          | *         | *         | *         | *        | Instrument Panel Can L Signal > Computer             |
+| 18  | 133B | *            | *          | *         | *         | *         | *        | Instrument Panel Can H Signal > Computer             |
+| 19  | 60PC | *            | *          | *         |           |           |          | Passenger Airbag Off Warning Light Control           |
+| 20  | 60PB | *            | *          | *         |           |           |          | Passenger Airbag Off Warning Light + Feed            |
+| 21  | 96L  | *            | *          | *         |           |           |          | Driver's Seatbelt Reminder Light Control             |
+| 22  | 60PD |              | *          |           |           |           |          | Passenger Airbag On Warning Light Control            |
+| 23  | 47C  |              |            |           | *         |           |          | External Temperature Sensor + Signal                 |
+| 24  | 47D  |              |            |           | *         |           |          | External Temperature Sensor Zero Volts Signal        |
