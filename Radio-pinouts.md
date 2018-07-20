@@ -1,4 +1,4 @@
-Radiosat Classic/Classic Bluetooth
+## Radiosat Classic/Classic Bluetooth
 
 ![Renault ISO Connectors](https://github.com/fparmentier/renaultstuff/blob/master/Multimedia/ISO-connector.jpg)
 
@@ -25,5 +25,37 @@ Radiosat Classic/Classic Bluetooth
 | B6  | 34H  | Left Hand Front Loudspeaker - Signal                 |
 | B7  | 34A  | Left Hand Rear Loudspeaker + Signal                  |
 
-Radiosat R-Plug & Radio+
-
+## Radiosat R-Plug & Radio+
+| Connector | Pin | Code | Description                               |
+|-----------|-----|------|-------------------------------------------|
+| A         | 1   | 34A  | Left Hand Rear Loudspeaker + Signal       |
+| A         | 2   | 34G  | Left Hand Front Loudspeaker + Signal      |
+| A         | 3   | 34E  | Right Hand Front Loudspeaker + Signal     |
+| A         | 5   | BP1H |                                           |
+| A         | 6   | 34B  | Left Hand Rear Loudspeaker - Signal       |
+| A         | 7   | 34H  | Left Hand Front Loudspeaker - Signal      |
+| A         | 8   | 34F  | Right Hand Front Loudspeaker - Signal     |
+| A         | 9   | 34D  | Right Hand Rear Loudspeaker + Signal      |
+| A         | 10  | 34C  | Right Hand Rear Loudspeaker - Signal      |
+| A         | 12  | MT   | Radio Electrical Earth                    |
+| B         | 1   | 34HY | Multimedia Stop/Start Control             |
+| B         | 2   | 34HU | Multimedia Wake-Up Signal                 |
+| B         | 7   | 107F | Multimedia Microphone Signal              |
+| B         | 8   | 107G | Hands Free Telephone Microphone +         |
+| B         | 9   | 34ET | - Line In                                 |
+| B         | 10  | 34EE | Left Hand Line In + Signal                |
+| B         | 13  | 34EM |                                           |
+| B         | 14  | 34HD | - Navigation Voice                        |
+| B         | 15  | 34HG | + Navigation Voice                        |
+| B         | 16  | TB85 |                                           |
+| B         | 19  | 107W | Diagnostic Socket Can H Multimedia Signal |
+| B         | 20  | 107X | Diagnostic Socket Can L Multimedia Signal |
+| B         | 23  | 107J | Telephone Microphone Screening            |
+| B         | 25  | TB37 | Line In Shielded Cable                    |
+| B         | 26  | 34EC | Right Hand Line In + Signal               |
+| B         | 29  | TB27 | Navigation Voice Shielded Cable           |
+| B         | 30  | 34RA |                                           |
+| B         | 31  | 34RC |                                           |
+| B         | 32  | 34RD |                                           |
+| C         | 1   | TB39 | Am/Fm1 Radio Shielding Braid              |
+| C         | 2   | 34EP | Am/Fm1 Radio Signal                       |
