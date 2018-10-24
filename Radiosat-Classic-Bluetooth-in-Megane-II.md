@@ -45,7 +45,8 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | 17       | 133C | CAN L Signal                  | R369,13                                 |
 | 18       | 133B | CAN H Signal                  | R369,12                                 |
 
-### 261 ISO Connectors
+### 261
+#### ISO Connectors
 | ﻿Position | Code | Description           | Destination                                   |
 |----------|------|-----------------------|-----------------------------------------------|
 | A4       | BCP4 | +12V Battery          | R369,20 563,3 1959,3                          |
@@ -58,3 +59,18 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | B6       | 34H  | Left Front Speaker -  | 192,2 366,2                                   |
 | B7       | 34A  | Left Rear Speaker +   | 190,1                                         |
 | B8       | 34B  | Left Rear Speaker -   | 190,2                                         |
+
+#### Mini ISO Connectors
+| ﻿Position | Code | Description                       | Destination           |
+|----------|------|-----------------------------------|-----------------------|
+| 1        | 107X | Multimedia CAN L Signal           | 563,15 1959,2 R369,17 |
+| 2        | 107W | Multimedia CAN H Signal           | 563,16 1959,1 R369,16 |
+| 5        | 34HY | Multimedia Stop/Start Control     | 563,1                 |
+| 6        | 34HU | Multimedia Wake-Up Signal         | 563,11 1959,4         |
+| 13       | 107F | Multimedia Microphone Signal      | R675,2                |
+| 14       | 107G | Hands Free Telephone Microphone + | R675,3                |
+| 15       | 107J | Telephone Microphone Screening    | R675,1                |
+| 17       | 34EC | + Line In Right                   | 1959,2                |
+| 18       | 34EE | + Line In Left                    | 1959,3                |
+| 19       | 34ET | - Line In                         | 1959,7                |
+| 20       | TB37 | Line In Shielding                 | 1959,6                |
