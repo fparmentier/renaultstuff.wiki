@@ -1,5 +1,6 @@
 This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 
+![](../../Diagrams/Wiring-Loom_Radiosat-Classic-Bluetooth-MeganeII.svg)
 
 ### R369 Multimedia connection behind dashboard
 
