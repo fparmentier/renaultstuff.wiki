@@ -23,7 +23,7 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | 3        | 34AR | Steeringwheel control L2  | 563,6       |
 | 4        | 34AU | Steeringwheel control IN2 | 563,8       |
 | 5        | 34AQ | Steeringwheel control L1  | 563,5       |
-| 6        | 34AS | Steeringwheel control IN0 | 563,1       |
+| 6        | 34AS | Steeringwheel control IN0 | 563,10      |
 | 7        | 34AP | Steeringwheel control L0  | 563,4       |
 
 ### 653 Interior display
@@ -35,9 +35,9 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | 4        | 34AP | Steeringwheel control L0      | 325,7                                   |
 | 5        | 34AQ | Steeringwheel control L1      | 325,5                                   |
 | 6        | 34AR | Steeringwheel control L2      | 325,3                                   |
-| 7        | 34AU | Steeringwheel control IN2     | 325,4                                   |
-| 8        | 34AT | Steeringwheel control IN1     | 325,2                                   |
-| 9        | 34AS | Steeringwheel control IN0     | 325,6                                   |
+| 8        | 34AU | Steeringwheel control IN2     | 325,4                                   |
+| 9        | 34AT | Steeringwheel control IN1     | 325,2                                   |
+| 10       | 34AS | Steeringwheel control IN0     | 325,6                                   |
 | 11       | 34HU | Multimedia Wake-Up Signal     | 261,6 1959,4                            |
 | 12       | NAM  | Ground                        | R369,1 261,A8, 1959,7 Voltage regulator |
 | 15       | 107X | Multimedia CAN L Signal       | R369,17 261,1 1959,2                    |
