@@ -1,6 +1,6 @@
 This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 
-## R369 Multimedia connection behind dashboard
+### R369 Multimedia connection behind dashboard
 
 | ﻿Position | Code | Description                 | Destination                                   |
 |----------|------|-----------------------------|-----------------------------------------------|
