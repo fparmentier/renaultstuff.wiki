@@ -44,3 +44,17 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | 16       | 107W | Multimedia CAN H Signal       | R369,16 261,2 1959,1                    |
 | 17       | 133C | CAN L Signal                  | R369,13                                 |
 | 18       | 133B | CAN H Signal                  | R369,12                                 |
+
+### 261 ISO Connectors
+| ﻿Position | Code | Description           | Destination                                   |
+|----------|------|-----------------------|-----------------------------------------------|
+| A4       | BCP4 | +12V Battery          | R369,20 563,3 1959,3                          |
+| A8       | NAM  | Ground                | R369,1 563,12 1959,7 Voltage regulator Ground |
+| B1       | 34D  | Right Rear Speaker +  | 189,1                                         |
+| B2       | 34C  | Right Rear Speaker -  | 189,2                                         |
+| B3       | 34E  | Right Front Speaker + | 191,1 365,1                                   |
+| B4       | 34F  | Right Front Speaker - | 191,2 365,2                                   |
+| B5       | 34G  | Left Front Speaker +  | 192,1 366,1                                   |
+| B6       | 34H  | Left Front Speaker -  | 192,2 366,2                                   |
+| B7       | 34A  | Left Rear Speaker +   | 190,1                                         |
+| B8       | 34B  | Left Rear Speaker -   | 190,2                                         |
