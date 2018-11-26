@@ -35,13 +35,13 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | 4   | 34AP | Steeringwheel control L0                      | 325,7                                   |
 | 5   | 34AQ | Steeringwheel control L1                      | 325,5                                   |
 | 6   | 34AR | Steeringwheel control L2                      | 325,3                                   |
-| 7   | 34AO | Steeringwheel control L3                      |                                         |
+| 7   | 34AO | Steeringwheel control L3                      | Not in use                              |
 | 8   | 34AU | Steeringwheel control IN2                     | 325,4                                   |
 | 9   | 34AT | Steeringwheel control IN1                     | 325,2                                   |
 | 10  | 34AS | Steeringwheel control IN0                     | 325,6                                   |
 | 11  | 34HU | Multimedia Wake-Up Signal                     | 261,6 1959,4                            |
 | 12  | NAM  | Ground                                        | R369,1 261,A8, 1959,7 Voltage regulator |
-| 13  |      |                                               |                                         |
+| 13  |      |                                               | Not in use                              |
 | 14  | 96C  | + Driver's Seatbelt Reminder Light            | 1601,4                                  |
 | 15  | 107X | Multimedia CAN L Signal                       | R369,17 261,1 1959,2                    |
 | 16  | 107W | Multimedia CAN H Signal                       | R369,16 261,2 1959,1                    |
@@ -50,9 +50,9 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | 19  | 60PC | Passenger Airbag Off Warning Light Control    | 1601,1                                  |
 | 20  | 60PB | Passenger Airbag Off Warning Light + Feed     | 1601,2                                  |
 | 21  | 96L  | Driver's Seatbelt Reminder Light Control      | 1061,3                                  |
-| 22  | 60PD | Passenger Airbag On Warning Light Control     |                                         |
-| 23  | 47C  | External Temperature Sensor + Signal          |                                         |
-| 24  | 47D  | External Temperature Sensor Zero Volts Signal |                                         |
+| 22  | 60PD | Passenger Airbag On Warning Light Control     | Not in use                              |
+| 23  | 47C  | External Temperature Sensor + Signal          | Not in use                              |
+| 24  | 47D  | External Temperature Sensor Zero Volts Signal | Not in use                              |
 
 ### 261
 #### ISO Connectors
