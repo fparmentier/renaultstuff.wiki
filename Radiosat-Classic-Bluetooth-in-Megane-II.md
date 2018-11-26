@@ -13,6 +13,7 @@ This page describes how to put a headunit from a Clio III Ph2 into a Megane II.
 | 13       | 133C | CAN L Signal                | 563,17                                        |
 | 16       | 107W | Multimedia CAN H Signal     | 563,16 261,2 1959,1                           |
 | 17       | 107X | Multimedia CAN L Signal     | 563,15 261,1 1959,2                           |
+| 18       | 34GD |                             |                                               |
 | 19       | 34AM | +12V 300mA Aerial Amplifier | Voltage regulator Out                         |
 | 20       | BCP4 | +12V Battery                | 563,3 261,A8 1959,3                           |
 
